@@ -3,7 +3,7 @@
   "slug": "seva",
   "name": "SEVA — Enciclopedia stării de bine",
   "version": "2.3.3",
-  "updated": "2026-11-20",
+  "updated": "2026-11-22",
   "description": "Ghid complet, off-line, despre starea de bine: ritm circadian, somn, respirație, nutriție, mișcare, minte, obiceiuri și resurse — un singur fișier, fără cont, fără urmărire.",
   "egress": [],
   "permissions": [
@@ -19,8 +19,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1632290,
-  "sha256": "7d8bc6ea54bfea8c41a11ab370c345978433d9b62622b86405bfef6fd96fe9e0",
+  "sizeBytes": 1632350,
+  "sha256": "bbb20f36f5a2e61fe148f9c97929237fe9a0f3f4a4c0f797c91bcb3c430c0188",
   "csp": {
     "present": true,
     "directives": {
@@ -35,7 +35,8 @@
       "base-uri": "'none'",
       "form-action": "'none'",
       "manifest-src": "'self'",
-      "worker-src": "'self'"
+      "worker-src": "'self'",
+      "upgrade-insecure-requests": "''"
     },
     "scriptInline": "hash",
     "connect": "'none'"
