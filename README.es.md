@@ -117,7 +117,7 @@ fff-kit 1.1.4: objetivos táctiles y tamaño mínimo de texto; objetivos táctil
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las posibles bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
+Apache-2.0 — véase el archivo `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Las posibles bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
 
 ## Autor
 

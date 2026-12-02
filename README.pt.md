@@ -117,7 +117,7 @@ fff-kit 1.1.4: alvos de toque e tamanho mínimo do texto; alvos de toque e texto
 
 ## Licença
 
-MIT — ver o ficheiro `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Apache-2.0 — ver o ficheiro `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
 ## Autor
 

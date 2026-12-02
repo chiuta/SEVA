@@ -117,7 +117,7 @@ fff-kit 1.1.4: Touch-Ziele und Mindestschriftgröße; Touch-Ziele und Text korri
 
 ## Lizenz
 
-MIT — siehe die Datei `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuell in die Datei eingebundene Drittanbieter-Bibliotheken behalten ihre eigenen Lizenzen.
+Apache-2.0 — siehe die Datei `LICENSE`. © 2026 Alexandru-Ionuț Chiuță (Alexio). Eventuell in die Datei eingebundene Drittanbieter-Bibliotheken behalten ihre eigenen Lizenzen.
 
 ## Autor
 

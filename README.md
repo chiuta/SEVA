@@ -150,7 +150,7 @@ fff-kit 1.1.4: touch targets and minimum text size; touch targets and text size 
 
 ## License
 
-MIT — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). Any third-party libraries included in the file keep their own licenses.
+Apache-2.0 — see the `LICENSE` file. © 2026 Alexandru-Ionuț Chiuță (Alexio). Any third-party libraries included in the file keep their own licenses.
 
 ## Author
 

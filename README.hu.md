@@ -117,7 +117,7 @@ fff-kit 1.1.4: érintési célok és minimális szövegméret; érintési célok
 
 ## Licenc
 
-MIT — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlba esetleg beillesztett harmadik féltől származó könyvtárak megtartják saját licencüket.
+Apache-2.0 — lásd a `LICENSE` fájlt. © 2026 Alexandru-Ionuț Chiuță (Alexio). A fájlba esetleg beillesztett harmadik féltől származó könyvtárak megtartják saját licencüket.
 
 ## Szerző
 
