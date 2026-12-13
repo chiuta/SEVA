@@ -4,10 +4,6 @@
 
 - Import mai robust: fișierele JSON de peste 5 MB sunt respinse înainte de citire; importul de notițe validează tipurile, tunde textul (titlu 200, text 5000 de caractere), omite duplicatele și limitează lista la 500. Test nou `tests/import-robust.test.mjs`.
 
-## Nepublicat
-
-- Import mai robust: fișierele JSON de peste 5 MB sunt respinse înainte de citire; importul de notițe validează tipurile, tunde textul (titlu 200, text 5000 de caractere), omite duplicatele și limitează lista la 500. Test nou `tests/import-robust.test.mjs`.
-
 ## 2.3.5 — 2026-12-13
 
 Audit adversarial (13 decembrie 2026):
