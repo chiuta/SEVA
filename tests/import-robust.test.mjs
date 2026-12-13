@@ -1,0 +1,21 @@
+// SEVA — import robust: fișiere prea mari respinse, notițe validate (tipuri, lungime, duplicate). Rulare: PW_ROOT=<dir> node tests/import-robust.test.mjs
+import fs from "fs"; import os from "os"; import path from "path";
+import {launch, check, summary} from "./_lib.mjs";
+const {browser, page, st} = await launch();
+await page.evaluate(() => document.querySelector('.navlink[data-sec="notite"]') && document.querySelector('.navlink[data-sec="notite"]').click());
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "seva-"));
+const put = async (name, content) => { const f = path.join(tmp, name); fs.writeFileSync(f, content); await page.setInputFiles("#noteImportFile", f); await page.waitForTimeout(250); };
+const notes = () => page.evaluate(() => [...document.querySelectorAll("#noteList .glossitem")].map(e => [e.querySelector("dt").textContent.replace(/ ✕$/, ""), e.querySelector("dd").textContent]));
+await put("ok.json", JSON.stringify({seva_notite: [{t: "A", d: "alfa"}, {t: "A", d: "alfa"}, {t: 5, d: "x"}, {t: "B", d: {x: 1}}, null, {t: "  C  ", d: " gamma "}, {t: "X".repeat(900), d: "y".repeat(9000)}]}));
+const got = await notes();
+check("duplicatele și intrările invalide sunt omise", got.length === 3, got.map(n => n[0].slice(0, 5)));
+check("textul este tuns", got.some(n => n[0] === "C" && n[1] === "gamma"));
+check("lungimile sunt limitate", got.some(n => n[0].length === 200 && n[1].length === 5000));
+const before = got.length;
+await put("big.json", JSON.stringify({seva_notite: [{t: "Z", d: "z"}], pad: "p".repeat(6 * 1024 * 1024)}));
+check("fișier > 5 MB respins", (await notes()).length === before);
+check("mesaj de eroare afișat", /invalid/i.test(await page.textContent("#noteStatus")) || /Fișier invalid/.test(await page.textContent("#noteStatus")));
+await put("junk.json", "{nu e json");
+check("JSON stricat nu strică starea", (await notes()).length === before);
+check("fără erori JS", st.errs.length === 0, st.errs);
+await browser.close(); summary();
