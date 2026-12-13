@@ -1,5 +1,9 @@
 # Jurnal de modificări — SEVA
 
+## Neversionat — 2026-12-13 (remedieri P0)
+
+- Linii de criză: adăugată mențiunea că numerele sunt românești, că 112 funcționează în toate țările UE și, în alt loc, «serviciile de urgență locale» (8 limbi). Nu s-au inventat numere naționale; restul neschimbat.
+
 ## 2.3.5 — 2026-12-13
 
 Audit adversarial (13 decembrie 2026):
