@@ -19,8 +19,8 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1689955,
-  "sha256": "a587c6c68ff5a236bb7c6ce99311f11c7eeb592a909ef734f8f3b568ace3cd61",
+  "sizeBytes": 1691576,
+  "sha256": "2887d17648ccb87b8373adccf6c6d9a556aa173b4fbbc2fb210023fa4115e3af",
   "csp": {
     "present": true,
     "directives": {
@@ -101,10 +101,10 @@
   "selfSerializing": true,
   "quality": {
     "scores": {
-      "perf": 0,
-      "a11y": 0,
-      "bp": 0,
-      "seo": 0
+      "perf": 30,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 92
     },
     "date": "2026-12-18",
     "tool": "Lighthouse 12.8.2",
