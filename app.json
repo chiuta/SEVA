@@ -19,13 +19,13 @@
     "BroadcastChannel"
   ],
   "storageKeys": [],
-  "sizeBytes": 1691576,
-  "sha256": "2887d17648ccb87b8373adccf6c6d9a556aa173b4fbbc2fb210023fa4115e3af",
+  "sizeBytes": 1694014,
+  "sha256": "0d49df7494ed0f8c72e7c2b02f6eae924c9ad8aef3a51d0a71c891beb2df8e67",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×12",
+      "script-src": "sha256×13",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data: blob:",
       "media-src": "blob: data:",
