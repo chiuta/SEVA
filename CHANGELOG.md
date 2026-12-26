@@ -1,5 +1,9 @@
 # Jurnal de modificări — SEVA
 
+## 2.4.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+
 ## Neversionat — 2026-12-13 (remedieri P0)
 
 - Linii de criză: adăugată mențiunea că numerele sunt românești, că 112 funcționează în toate țările UE și, în alt loc, «serviciile de urgență locale» (8 limbi). Nu s-au inventat numere naționale; restul neschimbat.
